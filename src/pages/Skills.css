@@ -1,0 +1,62 @@
+.skills-page {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.skills-hero .section-title {
+  margin-bottom: 0.85rem;
+}
+
+.skills-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.skills-stats article {
+  border: 1px solid var(--border);
+  border-radius: 1.1rem;
+  padding: 1.1rem 1.2rem;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.skills-stats strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 1.8rem;
+  color: var(--accent);
+}
+
+.skills-stats span {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.skill-groups {
+  display: grid;
+  gap: 1rem;
+}
+
+.skill-group {
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  padding: 1.4rem;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent);
+}
+
+.skill-group h2 {
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+}
+
+.skill-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+@media (max-width: 720px) {
+  .skills-stats {
+    grid-template-columns: 1fr;
+  }
+}

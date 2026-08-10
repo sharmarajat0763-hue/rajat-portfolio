@@ -1,0 +1,149 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  backdrop-filter: blur(16px);
+  background: rgba(16, 24, 32, 0.82);
+  border-bottom: 1px solid transparent;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 5.25rem;
+}
+
+.brand {
+  position: relative;
+  overflow: hidden;
+  font-family: var(--display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-h);
+  line-height: 1;
+}
+
+.brand-main,
+.brand-alt {
+  display: inline-block;
+  transition: transform 0.45s ease;
+}
+
+.brand-alt {
+  position: absolute;
+  inset: 0 auto auto 0;
+  transform: translateY(110%);
+}
+
+.brand:hover .brand-main {
+  transform: translateY(-110%);
+}
+
+.brand:hover .brand-alt {
+  transform: translateY(0);
+}
+
+.accent {
+  color: var(--accent);
+}
+
+.desktop-nav {
+  display: none;
+  gap: 1.75rem;
+}
+
+.nav-link {
+  position: relative;
+  font-weight: 600;
+  color: var(--text);
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent);
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.45rem;
+  height: 2px;
+  background: var(--accent);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.header-resume {
+  display: none;
+}
+
+.menu-toggle {
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: transparent;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  width: 16px;
+  height: 2px;
+  background: var(--text-h);
+  transition: transform 0.2s ease;
+}
+
+.mobile-nav {
+  display: none;
+  border-top: 1px solid var(--border);
+  background: rgba(18, 26, 34, 0.98);
+}
+
+.mobile-nav.open {
+  display: block;
+}
+
+.mobile-nav nav {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1rem 1.25rem 1.4rem;
+}
+
+.mobile-nav .nav-link {
+  padding: 0.85rem 0.4rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.mobile-nav .btn {
+  margin-top: 0.75rem;
+  width: 100%;
+}
+
+@media (min-width: 980px) {
+  .desktop-nav {
+    display: flex;
+  }
+
+  .header-resume {
+    display: inline-flex;
+  }
+
+  .menu-toggle,
+  .mobile-nav {
+    display: none !important;
+  }
+}

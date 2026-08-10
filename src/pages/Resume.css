@@ -1,0 +1,130 @@
+.resume-page {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.resume-hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: end;
+}
+
+.resume-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.resume-tabs button {
+  height: 40px;
+  padding: 0 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.resume-tabs button.active {
+  background: var(--accent);
+  color: var(--bg);
+  border-color: var(--accent);
+}
+
+.timeline,
+.edu-grid,
+.resume-skills,
+.about-panel {
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  padding: 1.4rem;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.timeline h2,
+.about-panel h2 {
+  margin-bottom: 1.25rem;
+  font-size: 1.5rem;
+}
+
+.timeline-item {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.1rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.timeline-item:first-of-type {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.timeline-meta span,
+.company {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.timeline-body h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.35rem;
+}
+
+.timeline-body ul,
+.about-panel ul,
+.edu-grid ul,
+.resume-skills ul {
+  margin: 0.75rem 0 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.edu-grid,
+.resume-skills {
+  display: grid;
+  gap: 1rem;
+}
+
+.edu-grid article,
+.resume-skills article {
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1.1rem;
+}
+
+.edu-grid span {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.edu-grid h3,
+.resume-skills h3 {
+  margin: 0.35rem 0 0.55rem;
+  font-size: 1.2rem;
+}
+
+.skill-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.about-panel p {
+  max-width: 48rem;
+}
+
+@media (min-width: 860px) {
+  .timeline-item {
+    grid-template-columns: 180px 1fr;
+  }
+
+  .edu-grid,
+  .resume-skills {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
